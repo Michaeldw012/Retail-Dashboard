@@ -1,5 +1,3 @@
-# Create README.md file - CLEAN VERSION with tables only
-readme_content = """
 # 📊 Interactive Retail Dashboard
 
 > A live, interactive business intelligence dashboard for retail analytics, featuring real-time sales trends, store performance, category breakdowns, and KPI metrics
@@ -10,7 +8,7 @@ readme_content = """
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Deployed](https://img.shields.io/badge/Deployed-Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app-name.streamlit.app)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://retail-dashboard-thg4wqvkio8vvqykgesj9t.streamlit.app/)
 
 ---
 
@@ -54,9 +52,7 @@ readme_content = """
 ## 🌐 Live Demo
 
 **View the live dashboard here:**
-👉 [https://your-app-name.streamlit.app](https://your-app-name.streamlit.app)
-
-*Replace `your-app-name` with your actual Streamlit Cloud URL after deployment.*
+👉 [https://retail-dashboard-thg4wqvkio8vvqykgesj9t.streamlit.app/](https://retail-dashboard-thg4wqvkio8vvqykgesj9t.streamlit.app/)
 
 ---
 
@@ -186,24 +182,20 @@ The Interactive Retail Dashboard provides:
 ## 🚀 Installation & Usage
 
 ### Option 1: View Live Demo (Recommended)
-👉 [https://your-app-name.streamlit.app](https://your-app-name.streamlit.app)
+👉 [https://retail-dashboard-thg4wqvkio8vvqykgesj9t.streamlit.app/](https://retail-dashboard-thg4wqvkio8vvqykgesj9t.streamlit.app/)
 
 ### Option 2: Run Locally
 
 1. Clone the repository:
    ```bash
    git clone https://github.com/Michaeldw012/Retail-Dashboard.git
-   
+   cd Retail-Dashboard
 2. Install Requirements:
-bash
-pip install -r requirements.txt
-
+   pip install -r requirements.txt
 3. Run the app:
+   streamlit run Streamlit-retail_dashboard.py
+4. Open your browser to http://localhost:85016
 
-bash
-streamlit run retail_dashboard.py
-
-4. Open your browser to http://localhost:8501
 💼 Business Impact
 By implementing this dashboard, retail teams can achieve:
 
@@ -284,6 +276,4 @@ If you found this project helpful, please star this repository and share it with
 "Data is the new oil - refine it, visualize it, and use it wisely."
 
 
-
-
-   
+ 
